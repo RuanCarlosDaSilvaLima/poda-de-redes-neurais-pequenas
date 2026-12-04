@@ -8,8 +8,8 @@ Projeto desenvolvido para a disciplina de Inteligência Artificial do curso de B
 
 | Notebook | Executar no Google Colab |
 |---|---|
-| Implementação experimental | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/poda-de-redes-neurais-pequenas/blob/main/01_experimentos_poda_mlp.ipynb) |
-| Geração das tabelas e do quadro | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/poda-de-redes-neurais-pequenas/blob/main/02_geracao_tabelas.ipynb) |
+| Implementação experimental | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RuanCarlosDaSilvaLima/poda-de-redes-neurais-pequenas/blob/main/01_experimentos_poda_mlp.ipynb) |
+| Geração das tabelas e do quadro | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/RuanCarlosDaSilvaLima/poda-de-redes-neurais-pequenas/blob/main/02_geracao_tabelas.ipynb) |
 
 ## Sobre o projeto
 
