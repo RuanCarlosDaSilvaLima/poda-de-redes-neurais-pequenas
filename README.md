@@ -4,6 +4,13 @@ Uma análise do impacto da esparsidade no desempenho de classificação e na rei
 
 Projeto desenvolvido para a disciplina de Inteligência Artificial do curso de Bacharelado em Ciência da Computação do Instituto Federal de Educação, Ciência e Tecnologia do Ceará (IFCE) – Campus Aracati, 2026.
 
+## Notebooks do projeto
+
+| Notebook | Executar no Google Colab |
+|---|---|
+| Implementação experimental | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/poda-de-redes-neurais-pequenas/blob/main/01_experimentos_poda_mlp.ipynb) |
+| Geração das tabelas e do quadro | [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/SEU_USUARIO/poda-de-redes-neurais-pequenas/blob/main/02_geracao_tabelas.ipynb) |
+
 ## Sobre o projeto
 
 Esta pesquisa experimental, quantitativa e exploratória investiga o comportamento de uma rede neural do tipo Perceptron Multicamadas (MLP) de pequeno porte submetida à poda iterativa por magnitude.
