@@ -152,6 +152,56 @@ A meta de recuperação foi estabelecida considerando uma perda máxima de dois 
 | 95% | 100% | 100% | 60% |
 | 97% | 100% | 60% | 60% |
 
+## Visualização dos resultados experimentais
+
+### Evolução da acurácia da rede original
+
+![Acurácia da rede original](figuras/acuracia_modelo_original.png)
+
+O gráfico apresenta a evolução da acurácia nos conjuntos de treinamento e validação durante as 100 épocas de treinamento da rede original.
+
+### Desempenho no conjunto de validação
+
+![Acurácia na validação](figuras/acuracia_validacao.png)
+
+Comparação das médias das melhores acurácias de validação obtidas pelas três estratégias de recuperação em diferentes níveis de esparsidade.
+
+### Desempenho no conjunto de teste
+
+![Acurácia no teste](figuras/acuracia_teste.png)
+
+Mesmo com 97% de esparsidade, as estratégias de continuação e restauração dos pesos iniciais alcançaram acurácia média de 97,37%.
+
+### Épocas necessárias para recuperação
+
+![Épocas para recuperação](figuras/epocas_recuperacao.png)
+
+O esforço necessário para recuperação do desempenho não apresentou uma relação necessariamente proporcional ao aumento da esparsidade.
+
+A média considera exclusivamente as execuções que atingiram a meta de recuperação.
+
+### Taxa de recuperação
+
+![Taxa de recuperação](figuras/taxa_recuperacao.png)
+
+A estratégia de continuação do treinamento atingiu a meta de recuperação em todas as suas 30 execuções experimentais.
+
+### Curvas de recuperação com 90% de esparsidade
+
+![Recuperação com 90% de esparsidade](figuras/curva_recuperacao_90.png)
+
+Evolução da acurácia média das três estratégias durante o retreinamento, mantendo apenas 400 pesos ativos.
+
+### Curvas de recuperação com 97% de esparsidade
+
+![Recuperação com 97% de esparsidade](figuras/curva_recuperacao_97.png)
+
+Com apenas 120 pesos ativos, as estratégias apresentaram diferenças na velocidade de aprendizagem, na capacidade de recuperação e na variabilidade dos resultados.
+
+---
+
+*Fonte dos gráficos: elaborados pelos autores a partir dos resultados experimentais (2026).*
+
 ## Principais descobertas
 
 - Foi possível desativar 97% dos pesos da rede, mantendo somente 120 dos 4.000 pesos originais, além dos 97 vieses.
@@ -181,16 +231,25 @@ poda-de-redes-neurais-pequenas/
 ├── README.md
 ├── 01_experimentos_poda_mlp.ipynb
 ├── 02_geracao_tabelas.ipynb
-└── resultados_poda_mlp.zip
+├── resultados_poda_mlp.zip
+│
+└── figuras/
+    ├── acuracia_modelo_original.png
+    ├── acuracia_validacao.png
+    ├── acuracia_teste.png
+    ├── epocas_recuperacao.png
+    ├── taxa_recuperacao.png
+    ├── curva_recuperacao_90.png
+    └── curva_recuperacao_97.png
 ```
 
-| Arquivo | Descrição |
+| Arquivo ou diretório | Descrição |
 |---|---|
 | `01_experimentos_poda_mlp.ipynb` | Implementação da rede neural, pré-processamento, poda, retreinamento, avaliação e geração dos gráficos experimentais. |
 | `02_geracao_tabelas.ipynb` | Implementação da geração das quatro tabelas e do quadro utilizados no artigo científico. |
 | `resultados_poda_mlp.zip` | Arquivos CSV, históricos de treinamento, checkpoints e figuras produzidos durante os experimentos. |
+| `figuras/` | Gráficos experimentais disponibilizados para visualização direta no README. |
 | `README.md` | Documentação geral do projeto. |
-
 ## Como executar
 
 Os notebooks foram desenvolvidos no Google Colab, utilizando exclusivamente processamento em CPU.
